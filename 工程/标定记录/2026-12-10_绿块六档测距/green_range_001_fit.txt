@@ -1,0 +1,2 @@
+GREEN RANGE 001 race=2026-12-10-odom53-imu2 size_cm=4 reference=manual_floor_marks nominal_zero=claw_tip_projection end=cube_front_face axial_cm camera=UP
+SKIP 30 cm

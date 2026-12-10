@@ -1,0 +1,14 @@
+GREEN RANGE 002 race=2026-12-10-odom53-imu2 size_cm=4 reference=manual_floor_marks nominal_zero=claw_tip_projection end=cube_front_face axial_cm camera=UP
+END 30 cm attempt=1 ok=60/60 reason=OK
+MEDIAN cm=30 w,h,cx,y2,zw,zh,zground,lw=49.000,75.000,336.000,295.000,27.525,23.847,32.347,-1.306
+END 60 cm attempt=2 ok=60/60 reason=OK
+MEDIAN cm=60 w,h,cx,y2,zw,zh,zground,lw=27.000,42.000,339.000,188.000,47.058,37.813,57.710,-2.815
+END 90 cm attempt=3 ok=60/60 reason=OK
+MEDIAN cm=90 w,h,cx,y2,zw,zh,zground,lw=18.000,31.000,337.000,144.000,68.725,48.565,89.591,-3.778
+END 120 cm attempt=4 ok=60/60 reason=OK
+MEDIAN cm=120 w,h,cx,y2,zw,zh,zground,lw=13.000,19.000,339.000,124.000,94.233,77.704,121.448,-5.538
+NO_CAPTURE 150 cm reason=NO_GREEN greens=0 link=MANUAL_UP
+END 150 cm attempt=5 ok=60/60 reason=OK
+MEDIAN cm=150 w,h,cx,y2,zw,zh,zground,lw=13.000,19.000,339.000,106.000,92.977,75.754,180.886,-5.846
+NO_CAPTURE 180 cm reason=NO_GREEN greens=0 link=MANUAL_UP
+NO_CAPTURE 180 cm reason=NO_GREEN greens=0 link=MANUAL_UP

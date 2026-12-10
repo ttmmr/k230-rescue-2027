@@ -1,0 +1,1022 @@
+[
+ {
+  "tick": 53054,
+  "seq": 1059,
+  "flags": 7,
+  "gz": -2,
+  "integral": 4292169441,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 56704,
+  "seq": 1132,
+  "flags": 7,
+  "gz": -3,
+  "integral": 4292169436,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 57904,
+  "seq": 1156,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292169601,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 59154,
+  "seq": 1181,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292169651,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 60304,
+  "seq": 1204,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292169731,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 61504,
+  "seq": 1228,
+  "flags": 7,
+  "gz": -3,
+  "integral": 4292170116,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 63854,
+  "seq": 1275,
+  "flags": 7,
+  "gz": -4,
+  "integral": 4292168371,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 65054,
+  "seq": 1299,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292168231,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 66304,
+  "seq": 1324,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292168131,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 67504,
+  "seq": 1348,
+  "flags": 7,
+  "gz": 3,
+  "integral": 4292169236,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 69954,
+  "seq": 1397,
+  "flags": 7,
+  "gz": 1,
+  "integral": 4292169526,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 73504,
+  "seq": 1468,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292169651,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 74604,
+  "seq": 1490,
+  "flags": 7,
+  "gz": -3,
+  "integral": 4292169606,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 75754,
+  "seq": 1513,
+  "flags": 7,
+  "gz": 4,
+  "integral": 4292169611,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 78204,
+  "seq": 1562,
+  "flags": 7,
+  "gz": 1,
+  "integral": 4292170946,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 79404,
+  "seq": 1586,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292170681,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 81754,
+  "seq": 1633,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292172071,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 82904,
+  "seq": 1656,
+  "flags": 7,
+  "gz": 1,
+  "integral": 4292173186,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 84104,
+  "seq": 1680,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292174271,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 85254,
+  "seq": 1703,
+  "flags": 7,
+  "gz": -2,
+  "integral": 4292174631,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 86504,
+  "seq": 1728,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292174941,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 87704,
+  "seq": 1752,
+  "flags": 7,
+  "gz": 4,
+  "integral": 4292175111,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 88904,
+  "seq": 1776,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292176251,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 90104,
+  "seq": 1800,
+  "flags": 7,
+  "gz": -1,
+  "integral": 4292176746,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 91254,
+  "seq": 1823,
+  "flags": 7,
+  "gz": -1,
+  "integral": 4292176716,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 92454,
+  "seq": 1847,
+  "flags": 7,
+  "gz": 1,
+  "integral": 4292177256,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 93654,
+  "seq": 1871,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292177811,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 94904,
+  "seq": 1896,
+  "flags": 7,
+  "gz": -3,
+  "integral": 4292178686,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 96054,
+  "seq": 1919,
+  "flags": 7,
+  "gz": -3,
+  "integral": 4292178286,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 99654,
+  "seq": 1991,
+  "flags": 7,
+  "gz": -1,
+  "integral": 4292178926,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 100804,
+  "seq": 2014,
+  "flags": 7,
+  "gz": -5,
+  "integral": 4292178616,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 103154,
+  "seq": 2061,
+  "flags": 7,
+  "gz": 1,
+  "integral": 4292179126,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 104254,
+  "seq": 2083,
+  "flags": 7,
+  "gz": -1,
+  "integral": 4292179496,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 105354,
+  "seq": 2105,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292179131,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 106554,
+  "seq": 2129,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292179651,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 107754,
+  "seq": 2153,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292180211,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 110154,
+  "seq": 2201,
+  "flags": 7,
+  "gz": 1,
+  "integral": 4292181536,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 111354,
+  "seq": 2225,
+  "flags": 7,
+  "gz": -3,
+  "integral": 4292182906,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 112504,
+  "seq": 2248,
+  "flags": 7,
+  "gz": -1,
+  "integral": 4292183156,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 114904,
+  "seq": 2296,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292182961,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 116104,
+  "seq": 2320,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292182451,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 117254,
+  "seq": 2343,
+  "flags": 7,
+  "gz": 3,
+  "integral": 4292182956,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 119654,
+  "seq": 2391,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292183161,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 120804,
+  "seq": 2414,
+  "flags": 7,
+  "gz": -2,
+  "integral": 4292182321,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 122004,
+  "seq": 2438,
+  "flags": 7,
+  "gz": -3,
+  "integral": 4292182866,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 123204,
+  "seq": 2462,
+  "flags": 7,
+  "gz": -2,
+  "integral": 4292183101,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 124404,
+  "seq": 2486,
+  "flags": 7,
+  "gz": -2,
+  "integral": 4292182891,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 126754,
+  "seq": 2533,
+  "flags": 7,
+  "gz": -2,
+  "integral": 4292182861,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 129104,
+  "seq": 2580,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292183401,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 130304,
+  "seq": 2604,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292183201,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 131504,
+  "seq": 2628,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292183441,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 132704,
+  "seq": 2652,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292184261,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 133804,
+  "seq": 2674,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292184131,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 134904,
+  "seq": 2696,
+  "flags": 7,
+  "gz": -1,
+  "integral": 4292184626,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 136004,
+  "seq": 2718,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292184311,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 137104,
+  "seq": 2740,
+  "flags": 7,
+  "gz": 1,
+  "integral": 4292183786,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 138204,
+  "seq": 2762,
+  "flags": 7,
+  "gz": 0,
+  "integral": 4292182921,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 139304,
+  "seq": 2784,
+  "flags": 7,
+  "gz": 2,
+  "integral": 4292182981,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 140404,
+  "seq": 2806,
+  "flags": 7,
+  "gz": 1,
+  "integral": 4292183446,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ },
+ {
+  "tick": 141504,
+  "seq": 2828,
+  "flags": 7,
+  "gz": 3,
+  "integral": 4292183496,
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "motion": "4",
+  "who": 112,
+  "config": 1,
+  "bias": 34
+ }
+]

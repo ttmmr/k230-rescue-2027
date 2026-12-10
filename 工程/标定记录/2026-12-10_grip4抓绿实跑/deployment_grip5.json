@@ -1,0 +1,14 @@
+{
+  "build": "2026-12-10-grip5-10cm",
+  "readback": {
+    "race_grip4.py": "231E3AE0BC82AB95EB122575D74A63CE8DAD70AE3ADC8C07493E7438AE90C3DF",
+    "rescue_link.py": "2E46ACF2C266A6C1E008A336FBCB470641280489E791FCC390CFAC86DC0BA1E4",
+    "mp_deployment_source/deploy_config.json": "973200432BF625858B150D484D82F8B11E98AB0A7D304F6B3253838E0A2634E9",
+    "mp_deployment_source/yolo26n_3head_320.kmodel": "9C13EFA1508E19692797E6A026AA47B2A6D599AB93219D0C68166E2BA509EC15",
+    "main.py": "FA3AD691C1C62FE6C6FC7BA76E74D21E4AD99FC9208BE9693E8204D8D4E7CC34"
+  },
+  "stm32": "unchanged",
+  "drop_guard": "enabled",
+  "tests": "65 Python cases and three C harnesses passed",
+  "target_look_down_m": 0.1
+}

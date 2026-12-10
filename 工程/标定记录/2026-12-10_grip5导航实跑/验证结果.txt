@@ -1,0 +1,89 @@
+test_camera_down_then_up_updates_formula (test_v2.MissionTests.test_camera_down_then_up_updates_formula) ... ok
+test_carry_roi_danger_and_multiple (test_v2.MissionTests.test_carry_roi_danger_and_multiple) ... ok
+test_deliver_lost_vision_never_blind_drives (test_v2.MissionTests.test_deliver_lost_vision_never_blind_drives) ... ok
+test_empty_scene_advances_before_watchdog (test_v2.MissionTests.test_empty_scene_advances_before_watchdog) ... ok
+test_fine_turn_has_hardware_expiry (test_v2.MissionTests.test_fine_turn_has_hardware_expiry) ... ok
+test_missing_target_does_not_close_by_elapsed_time (test_v2.MissionTests.test_missing_target_does_not_close_by_elapsed_time) ... ok
+test_off_axis_stage_does_not_drive_toward_wrong_wall (test_v2.MissionTests.test_off_axis_stage_does_not_drive_toward_wrong_wall) ... ok
+test_release_claw_stays_open_during_retreat (test_v2.MissionTests.test_release_claw_stays_open_during_retreat) ... ok
+test_six_successes_do_not_end_mission (test_v2.MissionTests.test_six_successes_do_not_end_mission) ... ok
+test_stale_sensors_stop_and_latch (test_v2.MissionTests.test_stale_sensors_stop_and_latch) ... ok
+test_thin_zone_never_enters_map (test_v2.MissionTests.test_thin_zone_never_enters_map) ... ok
+test_two_empty_rounds_end_mission (test_v2.MissionTests.test_two_empty_rounds_end_mission) ... ok
+test_uncalibrated_drop_stops_without_counting (test_v2.MissionTests.test_uncalibrated_drop_stops_without_counting) ... ok
+test_zone_must_be_stable_and_subregion_is_used (test_v2.MissionTests.test_zone_must_be_stable_and_subregion_is_used) ... ok
+test_atomic_command_and_ttl (test_v2.ProtocolTests.test_atomic_command_and_ttl) ... ok
+test_batching_does_not_change_heading (test_v2.ProtocolTests.test_batching_does_not_change_heading) ... ok
+test_crc_reference (test_v2.ProtocolTests.test_crc_reference) ... ok
+test_duplicate_loss_and_wrap (test_v2.ProtocolTests.test_duplicate_loss_and_wrap) ... ok
+test_imu_failure_latches_stop (test_v2.ProtocolTests.test_imu_failure_latches_stop) ... ok
+test_individual_encoder_signs_prevent_cancellation (test_v2.ProtocolTests.test_individual_encoder_signs_prevent_cancellation) ... ok
+test_missing_wheel_never_becomes_valid_odometry (test_v2.ProtocolTests.test_missing_wheel_never_becomes_valid_odometry) ... ok
+test_reboot_is_reported (test_v2.ProtocolTests.test_reboot_is_reported) ... ok
+test_ruler_trial_through_race_odometry (test_v2.ProtocolTests.test_ruler_trial_through_race_odometry) ... ok
+test_stream_split_noise_and_crc (test_v2.ProtocolTests.test_stream_split_noise_and_crc) ... ok
+test_fractional_bias_and_batching (test_race_bias.BiasTests.test_fractional_bias_and_batching) ... ok
+test_interrupted_or_ambiguous_stillness_must_not_pass (test_race_bias.BiasTests.test_interrupted_or_ambiguous_stillness_must_not_pass) ... ok
+test_invalid_final_frame_revokes_pending_result (test_race_bias.BiasTests.test_invalid_final_frame_revokes_pending_result) ... ok
+test_large_static_change_not_learned_in_race (test_race_bias.BiasTests.test_large_static_change_not_learned_in_race) ... ok
+test_preflight_retries_and_active_mission_fault_latches (test_race_bias.BiasTests.test_preflight_retries_and_active_mission_fault_latches) ... ok
+test_stop_tracking_bounded_and_slow_real_turn_retained (test_race_bias.BiasTests.test_stop_tracking_bounded_and_slow_real_turn_retained) ... ok
+test_turn_rate_learning_uses_integral (test_race_bias.BiasTests.test_turn_rate_learning_uses_integral) ... ok
+test_boot_key_sampling_and_stop_only (test_visual_release.Tests.test_boot_key_sampling_and_stop_only) ... ok
+test_quality (test_visual_release.Tests.test_quality) ... ok
+test_complete_run_and_disarmed_reboot (test_straight_boot.BootTests.test_complete_run_and_disarmed_reboot) ... ok
+test_faults_and_independent_time_limit (test_straight_boot.BootTests.test_faults_and_independent_time_limit) ... ok
+test_fit_holds_out_distances_and_handles_bad_data (test_green_range.Tests.test_fit_holds_out_distances_and_handles_bad_data) ... ok
+test_lock_rejects_reassignment_and_partial_box (test_green_range.Tests.test_lock_rejects_reassignment_and_partial_box) ... ok
+test_six_marks_with_and_without_uart (test_green_range.Tests.test_six_marks_with_and_without_uart) ... ok
+test_ambiguous_danger_and_wrong_role_do_not_close (test_grip3.GripTests.test_ambiguous_danger_and_wrong_role_do_not_close) ... ok
+test_camera_timeout_prevents_motion (test_grip3.GripTests.test_camera_timeout_prevents_motion) ... ok
+test_close_requires_stopped_motion_and_postclose_evidence (test_grip3.GripTests.test_close_requires_stopped_motion_and_postclose_evidence) ... ok
+test_confirmed_single_green_bypasses_break_charge (test_grip3.GripTests.test_confirmed_single_green_bypasses_break_charge) ... ok
+test_field_update_counter_records_only_accepted_landmark (test_grip3.GripTests.test_field_update_counter_records_only_accepted_landmark) ... ok
+test_low_camera_only_creeps_on_visible_single_target_with_travel_budget (test_grip3.GripTests.test_low_camera_only_creeps_on_visible_single_target_with_travel_budget) ... ok
+test_missing_target_never_drives_or_closes_and_peeks_in_place (test_grip3.GripTests.test_missing_target_never_drives_or_closes_and_peeks_in_place) ... ok
+test_replay_distance_sequence_anchors_before_previous_blind_spot (test_grip3.GripTests.test_replay_distance_sequence_anchors_before_previous_blind_spot) ... ok
+test_seek_does_not_jump_from_close_to_far (test_grip3.GripTests.test_seek_does_not_jump_from_close_to_far) ... ok
+test_unreliable_far_green_not_written_to_map (test_grip3.GripTests.test_unreliable_far_green_not_written_to_map) ... ok
+test_closed_loop_pile_heading_reacquired_and_missing_frame_stops (test_grip4.MixedPile.test_closed_loop_pile_heading_reacquired_and_missing_frame_stops) ... ok
+test_danger_overlaps_jaw_even_if_center_outside_and_even_after_close (test_grip4.MixedPile.test_danger_overlaps_jaw_even_if_center_outside_and_even_after_close) ... ok
+test_final_guard_keeps_boundary_and_stale_frame_stops (test_grip4.MixedPile.test_final_guard_keeps_boundary_and_stale_frame_stops) ... ok
+test_green_in_mixed_pile_transfers_to_seek (test_grip4.MixedPile.test_green_in_mixed_pile_transfers_to_seek) ... ok
+test_high_camera_danger_does_not_hold_or_abort (test_grip4.MixedPile.test_high_camera_danger_does_not_hold_or_abort) ... ok
+test_logged_pile_bearings_request_rotation (test_grip4.MixedPile.test_logged_pile_bearings_request_rotation) ... ok
+test_near_push_ends_on_travel_budget (test_grip4.MixedPile.test_near_push_ends_on_travel_budget) ... ok
+test_nearest_isolated_block_is_not_the_pile (test_grip4.MixedPile.test_nearest_isolated_block_is_not_the_pile) ... ok
+test_one_green_at_jaw_others_outside_allows_confirmation (test_grip4.MixedPile.test_one_green_at_jaw_others_outside_allows_confirmation) ... ok
+test_seek_prefers_clear_approach_and_near_side_target_must_align (test_grip4.MixedPile.test_seek_prefers_clear_approach_and_near_side_target_must_align) ... ok
+test_all_five_recorded_trigger_distances_now_keep_head_up (test_grip5.TenCmTests.test_all_five_recorded_trigger_distances_now_keep_head_up) ... ok
+test_clipped_and_ambiguous_boxes_cannot_seed_a_distance (test_grip5.TenCmTests.test_clipped_and_ambiguous_boxes_cannot_seed_a_distance) ... ok
+test_no_new_frame_does_not_replace_target_at_anchor (test_grip5.TenCmTests.test_no_new_frame_does_not_replace_target_at_anchor) ... ok
+test_persistent_blue_at_jaw_does_not_reverse_then_clear_green_can_finish (test_grip5.TenCmTests.test_persistent_blue_at_jaw_does_not_reverse_then_clear_green_can_finish) ... ok
+test_persistent_empty_scene_never_rearms_forward_or_retreat (test_grip5.TenCmTests.test_persistent_empty_scene_never_rearms_forward_or_retreat) ... ok
+test_real_v2_decoder_signed_wheel_distance_then_camera_command (test_grip5.TenCmTests.test_real_v2_decoder_signed_wheel_distance_then_camera_command) ... ok
+test_untrusted_motion_stops_without_time_fallback (test_grip5.TenCmTests.test_untrusted_motion_stops_without_time_fallback) ... ok
+test_approach_closed_loop_at_four_fps (test_nav1.NavigationTests.test_approach_closed_loop_at_four_fps) ... ok
+test_both_sides_standoff_including_overshoot (test_nav1.NavigationTests.test_both_sides_standoff_including_overshoot) ... ok
+test_link_fault_while_scanning_stops_immediately (test_nav1.NavigationTests.test_link_fault_while_scanning_stops_immediately) ... ok
+test_logged_approach_and_sweep_past_old_deadline (test_nav1.NavigationTests.test_logged_approach_and_sweep_past_old_deadline) ... ok
+test_lost_zone_keeps_claw_and_total_deadline (test_nav1.NavigationTests.test_lost_zone_keeps_claw_and_total_deadline) ... ok
+test_no_zone_full_turn_stops_and_recovers_from_stationary (test_nav1.NavigationTests.test_no_zone_full_turn_stops_and_recovers_from_stationary) ... ok
+test_stalled_scan_and_wrong_direction_stop (test_nav1.NavigationTests.test_stalled_scan_and_wrong_direction_stop) ... ok
+test_stalled_translation_stops (test_nav1.NavigationTests.test_stalled_translation_stops) ... ok
+test_unprojectable_large_box_does_not_hide_valid_blue (test_nav1.NavigationTests.test_unprojectable_large_box_does_not_hide_valid_blue) ... ok
+
+----------------------------------------------------------------------
+Ran 74 tests in 3.737s
+
+OK
+check.c
+PASS: C gyro calibration, motion, vibration, interruptions, rounding and integration.
+check.c
+PASS: 6050/6500, late ACK, unknown ID, absent sensor, configuration errors
+test.c
+
+STM32 actual-source host tests: PASS (CRC/noise/lease/duplicate/pulse/IMU/error/wrap)
+
+
+

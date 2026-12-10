@@ -1,0 +1,80 @@
+{
+    "chip_type": "k230",
+    "inference_width": 320,
+    "inference_height": 320,
+    "confidence_threshold": 0.55,
+    "nms_threshold": 0.35,
+    "nncase_version": "2.9.0",
+    "model_type": "RawDet3",
+    "img_size": [
+        320,
+        320
+    ],
+    "anchors": [
+        [
+            10,
+            12,
+            18,
+            21,
+            94,
+            14
+        ],
+        [
+            33,
+            39,
+            136,
+            26,
+            98,
+            71
+        ],
+        [
+            193,
+            63,
+            99,
+            125,
+            260,
+            180
+        ]
+    ],
+    "mean": [
+        0.0,
+        0.0,
+        0.0
+    ],
+    "std": [
+        255.0,
+        255.0,
+        255.0
+    ],
+    "categories": [
+        "black_pyramid",
+        "black_strip",
+        "blue_cube",
+        "blue_safe_zone",
+        "green_cube",
+        "orange_cuboid",
+        "red_safe_zone"
+    ],
+    "class_roles": {
+        "normal": "green_cube",
+        "core": "black_pyramid",
+        "casualty": "orange_cuboid",
+        "danger": "blue_cube",
+        "safe_blue": "blue_safe_zone",
+        "safe_red": "red_safe_zone",
+        "ignore": [
+            "black_strip"
+        ]
+    },
+    "nms_option": false,
+    "kmodel_path": "yolo26n_3head_320.kmodel",
+    "num_classes": 7,
+    "role_confidence": {
+        "normal": 0.3,
+        "core": 0.3,
+        "casualty": 0.4,
+        "danger": 0.3,
+        "safe_blue": 0.55,
+        "safe_red": 0.55
+    }
+}
